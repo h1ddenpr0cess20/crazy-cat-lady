@@ -1,10 +1,10 @@
-import { CIVIC } from 'madness-engine/scenery/civic';
-import { DISCOURSE } from 'madness-engine/scenery/discourse';
+import { CIVIC } from 'madness-classics/scenery/civic';
+import { DISCOURSE } from 'madness-classics/scenery/discourse';
 import { milk } from 'madness-engine/props/groceries';
 import { krystal } from './krystal.js';
-import { STREET } from 'madness-engine/scenery/street';
-import { scooter } from 'madness-engine/scenery/street.metrlol';
-import { truckwheel, VEHICLES, wheel } from 'madness-engine/scenery/vehicles';
+import { STREET } from 'madness-classics/scenery/street';
+import { scooter } from 'madness-classics/scenery/street.metrlol';
+import { truckwheel, VEHICLES, wheel } from 'madness-classics/scenery/vehicles';
 
 /** How much coarser than sculpted a model is meshed, by name: the cartons of milk, hundreds of them and small on screen. */
 const COARSE = { milk: 3 };

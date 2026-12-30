@@ -1,4 +1,4 @@
-import { createScore, themeFor } from 'madness-engine/music/score';
+import { createScore, themeFor } from 'madness-classics/music/score';
 
 /**
  * Every sound, made on the spot with Web Audio — no samples. Her footsteps

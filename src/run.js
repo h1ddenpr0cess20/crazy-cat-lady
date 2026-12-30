@@ -5,7 +5,7 @@ import { SWING } from './claws.js';
 import { COATS, createPack, START } from './pack.js';
 import { buildMap, DEPTH } from './map.js';
 import { BREAK_SPEED, createBall, GRAVITY, placeBall, PUSH, stepBall, TOP_SPEED } from 'madness-engine/physics';
-import { surfaceOf } from 'madness-engine/textures/town/surfaces';
+import { surfaceOf } from 'madness-classics/textures/town/surfaces';
 import { createTown } from './town.js';
 import { createTraffic } from './traffic.js';
 import { groundAxes } from 'madness-engine/views/town';
