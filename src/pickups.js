@@ -1,4 +1,4 @@
-import goldKey from 'madness-engine/props/key';
+import goldKey from 'madness-classics/props/key';
 import { createKit } from 'madness-engine/kit';
 import { createModel, createStatic } from 'madness-engine/models/model';
 import { CAST } from './cast/index.js';
